@@ -1,0 +1,27 @@
+# VANGUARD CTF 全套 — 可选 Python 增强依赖
+# 说明：核心 tools/ctfkit.py、vanguard_mcp.py、install.py、uninstall.py 均仅依赖 Python 3.10+ 标准库，
+# 无需安装本文件即可正常运行。以下包用于解锁 Word 导出、SSH 远端、格密码/密码学、图像与 AI 取证增强：
+
+# Word 总题解 (.docx) 导出
+python-docx>=1.1.0
+
+# 配置文件解析（可选）
+PyYAML>=6.0
+
+# 远程 Linux/Windows SSH/SFTP 与 AES-256-GCM 节点解密（remote_exec.py）
+cryptography>=42.0
+paramiko>=3.4.0
+
+# 网络与协议分析
+requests>=2.31.0
+
+# 图像 / 二维码 / 隐写增强
+Pillow>=10.0.0
+
+# 密码学与数学计算
+pycryptodome>=3.20.0
+sympy>=1.12
+numpy>=1.26.0
+
+# DSH 会话压缩日志读取（离线排查可选）
+zstandard>=0.22.0

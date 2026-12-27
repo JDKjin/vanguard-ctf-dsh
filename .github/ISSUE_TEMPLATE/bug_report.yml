@@ -1,0 +1,53 @@
+name: Bug Report
+description: 反馈插件异常、DSH 版本兼容性问题或解题工具报错
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: 感谢反馈！请勿在 Issue 中粘贴真实 API Key、Cookie、平台密码或未脱敏的赛事凭据。
+  - type: dropdown
+    id: dsh_version
+    attributes:
+      label: DeepSeek Harness (DSH) 版本
+      options:
+        - "0.4.0-rc.1"
+        - "0.3.0-rc.4"
+        - "0.3.0-rc.2 / 0.3.0-rc.3"
+        - "Other (请在下文说明)"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: 操作系统
+      options:
+        - Windows 10/11
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: dropdown
+    id: component
+    attributes:
+      label: 涉及模块
+      options:
+        - dsh-ctf 工作台插件
+        - dsh-guosai-preset 解题预设
+        - vanguard_mcp.py / 工具链
+        - install.py / 安装脚本
+        - 文档 / 其他
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤
+      placeholder: 清晰描述触发步骤、预期行为与实际行为...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 脱敏日志 / 错误信息
+      render: text

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 上游项目 CarpSec/awesome_dshCTF
+    url: https://github.com/CarpSec/awesome_dshCTF/
+    about: 本项目 dsh-ctf/ 工作台插件基于此上游项目二次开发
+  - name: DSH 版本兼容说明
+    url: https://github.com/
+    about: 提问前请先核对仓库内 docs/DSH_COMPATIBILITY.md

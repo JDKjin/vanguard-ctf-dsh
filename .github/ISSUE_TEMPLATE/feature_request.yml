@@ -1,0 +1,23 @@
+name: Feature Request
+description: 建议新题型工具、平台适配器、UI 改进或工作流增强
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 使用场景 / 痛点
+      placeholder: 在哪类 CTF 比赛或工作流中遇到需求...
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望方案
+      placeholder: 希望如何实现或交互...
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 备选方案或参考项目（可选）
